@@ -10,7 +10,7 @@
 
 ## About Me
 
-I'm passionate about Web application development, Blockchain, and AI.
+AI/ML Blockchain Enthusiast, Driving human-agent teams.
 
 ### 💼 What I Do
 I specialize in Web and Mobile Application development, and adore building innovative solutions that can bring real value to society. 
