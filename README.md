@@ -14,7 +14,7 @@ AI/ML/Blockchain Enthusiast, Driving human-agent teams.
 
 ### 💼 What I Do
 I specialize in Web and Mobile Application development, and adore building innovative solutions that can bring real value to society. 
-I am fluent in JavaScript and Python programming languages. Moreover, I love to get Rustyyy sometimes.
+I am fluent in TypeScript and Python. Moreover, I love to get Rustyyy sometimes.
 I'm always exploring new technologies and tools to expand my skill set and stay up-to-date with the latest trends in the industry.
 
 ### 🤝 Let's Connect
