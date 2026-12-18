@@ -1,6 +1,4 @@
-# Hi <img src="https://user-images.githubusercontent.com/64153988/206999317-888120f8-6ba1-4c19-ba35-08e87feb530a.gif" width="30"> I'm Subash
-
-<p align="center">
+# Hey <p align="center">
   <a href="https://subashcs.com.np">Check out my portfolio</a>
 </p>
 
