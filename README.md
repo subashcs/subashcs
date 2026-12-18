@@ -1,4 +1,4 @@
-<h3><a href="https://subashcs.com.np">Hey Check out my portfolio</a></h3>
+<h3>Hey, <a href="https://subashcs.com.np"> Check out my portfolio</a></h3>
 
 <p align="center">
   <a href="https://stackoverflow.com/users/6259598/subashcs" target="_blank"><img src="https://img.shields.io/badge/StackOverflow-FE7A16?style=flat&logo=stack-overflow&logoColor=white" /></a>
